@@ -19,8 +19,11 @@ const Informations = styled(Box)(({ theme }) => ({
   flex: 1,
   display: "flex",
   gap: "10px",
+  maxHeight: "50vh",
+  overflow: "hidden",
   [theme.breakpoints.down("lg")]: {
     flexDirection: "column",
+    minHeight: "fit-content",
   },
 }));
 
@@ -51,8 +54,10 @@ const Stats = styled(Box)(({ theme }) => ({
   flex: 1,
   display: "flex",
   gap: "10px",
+  maxHeight: "50vh",
   [theme.breakpoints.down("lg")]: {
     flexDirection: "column",
+    minHeight: "fit-content",
   },
 }));
 

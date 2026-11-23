@@ -99,9 +99,9 @@ export default function Birthday() {
           <Title ender={false}>{t("birthday.title")}</Title>
           <BirthdaySwiper slidesPerView={"auto"} spaceBetween={10}>
             {doSlidesExists &&
-              birthdaySlides.map((s) => {
+              birthdaySlides.map((s, idx) => {
                 return (
-                  <Slide key={s.name["en"]}>
+                  <Slide key={idx}>
                     <ProfileWrapper>
                       <Image src={s.profilePicture} alt={s.name["en"]} />
                     </ProfileWrapper>

@@ -10,11 +10,14 @@ import { calculatePercentage } from "../../../shared/lib/constants";
 import Title from "../../../shared/ui/Title";
 
 const StatusWrapper = styled(Box)(({ theme }) => ({
-  height: "210px",
+  height: "175px",
   display: "flex",
   flexDirection: "column",
   gap: "5px",
   borderBottom: `1px solid ${theme.palette.divider}`,
+  [theme.breakpoints.down("lg")]: {
+    height: "225px",
+  },
 }));
 
 const Employers = styled(Typography)({

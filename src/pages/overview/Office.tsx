@@ -31,7 +31,12 @@ export default function Office() {
     <OfficeWrapper>
       <WaitMode sx={{ borderRadius: "12px" }}>
         <Title ender={false}>{t("map.title")}</Title>
-        <Map src={MAP_LOCATION[lang]} allowFullScreen={true} loading="lazy" />
+        <Map
+          key={"office-map"}
+          src={MAP_LOCATION[lang]}
+          allowFullScreen={true}
+          loading="lazy"
+        />
       </WaitMode>
     </OfficeWrapper>
   );

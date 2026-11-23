@@ -32,27 +32,29 @@ interface ILoginForm {
 const LoginWrapper = styled(Box)(({ theme }) => ({
   width: "100%",
   height: "100%",
-  minHeight: "100vh",
   backgroundImage: `linear-gradient(${theme.palette.second.main}, ${alpha(theme.palette.second.main, 0.95)})`,
   display: "flex",
   justifyContent: "center",
   alignItems: "center",
   position: "relative",
   padding: "10px",
-  overflowY: "auto",
-  scrollbarWidth: "none",
+  paddingTop: "25px",
 }));
 
 const FormWrapper = styled(Box)(({ theme }) => ({
   width: "100%",
   maxWidth: "525px",
-  minHeight: "550px",
+  height: "100%",
+  maxHeight: "675px",
   backgroundColor: theme.palette.background.default,
   display: "flex",
   justifyContent: "center",
   alignItems: "center",
   borderRadius: "25px",
   padding: "10px",
+  border: "1px ",
+  overflowX: "hidden",
+  overflowY: "auto",
 }));
 
 const LoginForm = styled("form")({

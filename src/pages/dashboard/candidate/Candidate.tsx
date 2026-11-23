@@ -17,7 +17,6 @@ const CandidateWrapper = styled(Box)(({ theme }) => ({
   overflowX: "hidden",
   display: "flex",
   flexDirection: "column",
-
   gap: "5px",
   padding: "10px",
   [theme.breakpoints.down("lg")]: {
