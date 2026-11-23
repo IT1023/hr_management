@@ -19,8 +19,8 @@ const Informations = styled(Box)(({ theme }) => ({
   flex: 1,
   display: "flex",
   gap: "10px",
-  maxHeight: "50vh",
   overflow: "hidden",
+  minHeight: "350px",
   [theme.breakpoints.down("lg")]: {
     flexDirection: "column",
     minHeight: "fit-content",
