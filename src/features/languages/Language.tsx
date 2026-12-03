@@ -18,7 +18,7 @@ const LanguageSelect = styled(Select, {
 })<LanguageProps>(({ isFree, theme }) => ({
   height: "100%",
   textTransform: "uppercase",
-  border: "none",
+  border: "1px solid white",
   "& fieldset": {
     border: isFree ? "none" : `1px solid ${alpha(theme.palette.divider, 0.05)}`,
   },
@@ -39,10 +39,12 @@ export default function Language({ isFree = false }: LanguageProps) {
       <LanguageSelect
         value={i18n.language}
         onChange={(e) => changeLanguage(e.target.value as TLanguage)}
-        aria-label={t("language")}
         size="small"
         isFree={isFree}
         id="language"
+        inputProps={{
+          "aria-label": t("language"),
+        }}
       >
         <Option value={"en"} id="english" aria-label="Engish">
           🇺🇸

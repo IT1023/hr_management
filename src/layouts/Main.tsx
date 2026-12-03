@@ -44,6 +44,14 @@ const OutletWrapper = styled(Container)({
   flex: "1",
   overflowY: "scroll",
   scrollbarWidth: "none",
+  display: "flex",
+});
+
+const MainInsideWrapper = styled("main")({
+  width: "100%",
+  flex: "1",
+  overflowY: "scroll",
+  scrollbarWidth: "none",
 });
 
 export default function Main() {
@@ -71,13 +79,15 @@ export default function Main() {
           <Header />
         </HeaderWrapper>
         <OutletWrapper maxWidth="xl" ref={outletRef}>
-          {user && canAccess(role, "READ", resource) ? (
-            <Outlet />
-          ) : isValidResource(resource) ? (
-            <Forbidden />
-          ) : (
-            <NotFound />
-          )}
+          <MainInsideWrapper>
+            {user && canAccess(role, "READ", resource) ? (
+              <Outlet />
+            ) : isValidResource(resource) ? (
+              <Forbidden />
+            ) : (
+              <NotFound />
+            )}
+          </MainInsideWrapper>
         </OutletWrapper>
       </BodyWrapper>
     </MainWrapper>
